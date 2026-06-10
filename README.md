@@ -1,4 +1,4 @@
-# Traffic Rules Assistant (Tamil Nadu RAG Chatbot)
+# Traffic Rules Assistant (RAG Chatbot)
 
 An AI-powered assistant built using Retrieval-Augmented Generation (RAG) that provides context-aware answers about Tamil Nadu traffic rules, penalties, and driver rights. It combines semantic search with LLMs for accurate, explainable, and trustworthy responses.
 
